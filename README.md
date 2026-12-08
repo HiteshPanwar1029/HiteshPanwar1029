@@ -1,6 +1,6 @@
 <a href="https://hiteshpanwar1029.github.io/"><img src="banner.svg" width="100%" alt="Hitesh Panwar, analyst, data and AI, Dublin. Chart: flying a mouse costs $1.37 more than shipping it, which pays off once the chance of losing the sale reaches about 9%."></a>
 
-**Open to analyst roles in Dublin.** &nbsp;[Portfolio](https://hiteshpanwar1029.github.io/) · [LinkedIn](https://linkedin.com/in/hitesh-panwar0) · [Email](mailto:panwar.hitesh1029@gmail.com)
+**Open to analyst roles.** &nbsp;[Portfolio](https://hiteshpanwar1029.github.io/) · [LinkedIn](https://linkedin.com/in/hitesh-panwar0) · [Email](mailto:panwar.hitesh1029@gmail.com)
 
 I have a B.Tech in Computer Science, an MSc in Management from UCD Smurfit, and 1.5 years as a data science analyst in manufacturing, where a computer vision project I led cut the defect escape rate by 60%.
 

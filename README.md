@@ -2,7 +2,7 @@
 
 **Open to analyst roles.** &nbsp;[Portfolio](https://hiteshpanwar1029.github.io/) · [LinkedIn](https://linkedin.com/in/hitesh-panwar0) · [Email](mailto:panwar.hitesh1029@gmail.com)
 
-I have a B.Tech in Computer Science, an MSc in Management from UCD Smurfit, and 1.5 years as a data science analyst in manufacturing, where a computer vision project I led cut the defect escape rate by 60%.
+I have a B.Tech in Computer Science, an MSc in Management from UCD Smurfit, and 1.5 years as a data science analyst in manufacturing, where I analyzed telemetry data to draw business insights that resulted in making the client cost efficient & automated a manual process using Neural networks that cut the defect escape rate by 60%.
 
 ## Every project here starts with a question
 
